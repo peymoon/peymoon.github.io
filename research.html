@@ -100,10 +100,20 @@
 <main class="rs">
   <div class="rs-wrap">
     <h1>Research</h1>
-    <p class="rs-intro">I work on computer vision and machine learning. Lately my focus has been on generative models: making them easier to control and edit, and training multimodal models with less labeled data.</p>
+    <p class="rs-intro">I work on computer vision and machine learning. Lately my focus has been on generative models: making them easier to control and edit, and making multimodal models cheaper to train and faster to run.</p>
     <p class="rs-interests">A full list of publications is in my <a href="files/CV_Peyman_Gholami.pdf">CV</a>.</p>
 
     <h2>Selected projects</h2>
+
+    <div class="rs-item hl">
+      <a class="rs-thumb" href="https://peymoon.github.io/ansight/" style="background:#fff"><video autoplay loop muted playsinline poster="assets/images/ansight-thumb.jpg" aria-label="Ansight scoring image tokens, spreading its budget over the image and keeping the few tokens that answer the question"><source src="assets/videos/ansight.mp4" type="video/mp4"></video></a>
+      <div>
+        <div class="rs-title"><a href="https://peymoon.github.io/ansight/">Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning</a></div>
+        <div class="rs-venue">ICLR, 2027</div>
+        <div class="rs-links"><a href="https://peymoon.github.io/ansight/">project page</a> / <a href="https://peymoon.github.io/ansight/static/pdf/ANSIGHT.pdf">paper</a></div>
+        <p class="rs-desc">Makes vision-language models faster by keeping only the image tokens their answer depends on. With 5% of the visual tokens, LLaVA-NeXT-7B keeps 94.9% of its performance and runs 2.7&times; faster.</p>
+      </div>
+    </div>
 
     <div class="rs-item hl">
       <a class="rs-thumb" href="https://peymoon.github.io/discover/" style="background:#fff"><img src="assets/images/discover_timeline.gif" style="object-fit:contain" alt="DISCOVER timeline: REPR probes, guided selection, growing coverage and frozen reweighting over GRPO training" loading="lazy"></a>
