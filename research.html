@@ -111,7 +111,7 @@
         <div class="rs-title"><a href="https://peymoon.github.io/ansight/">Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning</a></div>
         <div class="rs-venue">ICLR, 2027</div>
         <div class="rs-links"><a href="https://peymoon.github.io/ansight/">project page</a> / <a href="https://peymoon.github.io/ansight/static/pdf/ANSIGHT.pdf">paper</a></div>
-        <p class="rs-desc">Makes vision-language models faster by keeping only the image tokens their answer depends on. With 5% of the visual tokens, LLaVA-NeXT-7B keeps 94.9% of its performance and runs 2.7&times; faster.</p>
+        <p class="rs-desc">Vision-language models turn an image into hundreds or thousands of tokens, but many questions need only a few of them. We train a small network to predict which tokens the model's own answer depends on, and drop the rest before the language model runs. With 5% of the tokens, LLaVA-NeXT-7B keeps 95% of its full performance and runs 2.7&times; faster.</p>
       </div>
     </div>
 
@@ -121,7 +121,7 @@
         <div class="rs-title"><a href="https://peymoon.github.io/discover/">DISCOVER: Online Variance-Guided Data Discovery for Budgeted Multimodal GRPO</a></div>
         <div class="rs-venue">NeurIPS, 2026</div>
         <div class="rs-links"><a href="https://peymoon.github.io/discover/">project page</a> / <a href="https://peymoon.github.io/discover/static/pdf/DISCOVER.pdf">paper</a></div>
-        <p class="rs-desc">Decides which prompts are worth labeling while a vision-language model trains, focusing on the ones it still answers inconsistently. With only 10% of the data labeled, it outperforms GRPO trained on the full pool for the same number of steps.</p>
+        <p class="rs-desc">Reinforcement learning with GRPO teaches a model only through questions that it sometimes gets right and sometimes gets wrong. As a vision-language model trains, we predict which unlabeled questions these are, and spend a small labeling budget on them. With only 10% of the questions labeled, we outperform training on the full set for the same number of steps.</p>
       </div>
     </div>
 
@@ -131,7 +131,7 @@
         <div class="rs-title"><a href="https://layered-diffusion-brushes.github.io/">Layered Diffusion Brushes</a></div>
         <div class="rs-venue">ICCV, 2025</div>
         <div class="rs-links"><a href="https://layered-diffusion-brushes.github.io/">project page</a> / <a href="https://ldb.peymang.com/">demo</a> / <a href="https://arxiv.org/abs/2405.00313">arXiv</a> / <a href="https://www.youtube.com/watch?v=UwlNrfnN4Cw">video</a></div>
-        <p class="rs-desc">Brush-based image editing with diffusion models, where every edit lives on its own layer and can be hidden, adjusted or removed later. No training required, and edits appear in real time.</p>
+        <p class="rs-desc">Users paint over a region of an image and describe the change they want, and a pretrained diffusion model edits that region. We keep each edit in its own layer, so users can adjust, hide, or delete edits in any order. By reusing the model's cached intermediate results, we bring each edit down to about 140 ms on a consumer GPU, without any training.</p>
       </div>
     </div>
 
@@ -140,7 +140,7 @@
       <div>
         <div class="rs-title">Face tracking and identification</div>
         <div class="rs-venue"><a href="https://www.mirametrix.com/">Mirametrix</a>, 2018&ndash;2020</div>
-        <p class="rs-desc">Deep learning models for recognizing faces and tracking facial landmarks, eyelids, head pose, attention and gaze.</p>
+        <p class="rs-desc">I led research and development of deep learning models that identify a face, locate its landmarks, track the eyelids, and measure fatigue. We built them for Mirametrix's Attention Sensing Engine.</p>
       </div>
     </div>
 
@@ -149,7 +149,7 @@
       <div>
         <div class="rs-title">OCT image analysis</div>
         <div class="rs-venue">M.Sc. research, University of Waterloo</div>
-        <p class="rs-desc">Automatic segmentation of retinal layers in OCT scans. Changes in the shape and thickness of these layers signal eye disease, so accurate segmentation helps ophthalmologists diagnose it.</p>
+        <p class="rs-desc">Optical coherence tomography (OCT) shows the layers of the retina in cross-section, and eye disease changes their shape and thickness. We developed an active contour method that outlines these layers automatically, and models that classify scans by disease. We also released <a href="https://arxiv.org/abs/1812.07056">OCTID</a>, a public database of retinal OCT images.</p>
       </div>
     </div>
 
@@ -159,7 +159,7 @@
         <div class="rs-title"><a href="https://ieeexplore.ieee.org/document/8015107">3D bioprinting of skin cells</a></div>
         <div class="rs-venue">IEEE Journal of Biomedical and Health Informatics</div>
         <div class="rs-links"><a href="https://ieeexplore.ieee.org/document/8015107">paper</a> / <a href="https://www.youtube.com/watch?v=0BQmb73_BMU">video</a></div>
-        <p class="rs-desc">A system that measures a chronic wound's 3D shape and prints skin cells directly onto it, to help the wound heal faster.</p>
+        <p class="rs-desc">We built a proof of concept that takes a photo of a chronic wound and prints a patch of skin cells to fit it. A user outlines the wound with a semi-automatic tool, and we convert the outline into instructions for a bioprinting robot. When we printed cells onto skin, the patch matched the dimensions of the target wound with over 95% similarity.</p>
       </div>
     </div>
   </div>
